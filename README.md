@@ -2,6 +2,8 @@
 
 车机 HMI 截图与 UI 设计稿的批量视觉比对工具（Windows / Python / PySide6）。
 
+> 仓库地址：https://github.com/YUAN207520/screenshot-compare
+
 ## 功能
 
 - **两组导入 · 文件名自动配对**：A 组（设计稿基准）与 B 组（车机实际截图）分别导入，按文件名主名自动配对；大小写、空格、扩展名差异均可匹配，多余的自动列为未匹配。
@@ -21,7 +23,7 @@
 - **忽略遮罩区域**：右键拖拽框选，可选「全局忽略（所有图生效）」或「仅此图忽略」；坐标归一化存储，随项目保存
 - **批量导出**：差异标注图、差异高亮图（黑底）、并排图、CSV 报告；可按「仅导出有差异项」过滤；导出在后台线程进行
 - **ADB 直连截图**（USB + 无线）
-  - 自动探测 adb（程序目录 / 打包目录 / `D:\uidq3834\platform-tools` / PATH，可在设置中手动指定）
+  - 自动探测 adb（程序目录 / 打包目录 / `platform-tools` / PATH / 设置中手动指定）
   - 设备列表、`IP:端口` 无线连接/断开、分辨率显示
   - `exec-out screencap` 截图，自动兜底 `screencap + pull`
   - **按设计稿文件名命名**：自动预选左侧列表中当前选中的配对名，下拉切换其他待截图文件，也可直接编辑文件名
@@ -37,7 +39,7 @@ start.bat
 或手动：
 
 ```bat
-"%LOCALAPPDATA%\Programs\Python\Python39\python.exe" main.py
+python main.py
 ```
 
 ### 依赖
@@ -58,6 +60,7 @@ build.bat
 
 产物：`dist\多截图批量对比工具\多截图批量对比工具.exe`（单目录版，约 140 MB）
 如需使用 ADB，把 `platform-tools` 文件夹（含 `adb.exe`）放到 exe 同目录即可自动识别。
+`platform-tools` 需自行从 [Android SDK 官网](https://developer.android.com/tools/releases/platform-tools) 下载（本仓库不包含）。
 
 ## 使用流程（典型）
 

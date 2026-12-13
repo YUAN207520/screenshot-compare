@@ -55,6 +55,7 @@ from ..core.image_loader import (
 )
 from ..core.exporter import ExportItem, export_batch
 from .adb_dialog import AdbShotDialog
+from .about_dialog import AboutDialog
 from .compare_runner import CompareOutcome, CompareRunner
 from .compare_workspace import CompareWorkspace
 from .export_dialog import ExportDialog
@@ -1799,13 +1800,7 @@ class MainWindow(QMainWindow):
         )
 
     def _show_about(self) -> None:
-        QMessageBox.about(
-            self, "关于",
-            f"<b>{APP_NAME}</b> v{APP_VERSION}<br><br>"
-            "两组车机截图批量对比：文件名自动配对、"
-            "透明度叠加、像素差异高亮、区域标记、批量导出，"
-            "并支持 ADB 直连截图。"
-        )
+        AboutDialog(self).exec()
 
     # ------------------------------------------------------------ 键盘
 

@@ -29,6 +29,8 @@
   - **按设计稿文件名命名**：自动预选左侧列表中当前选中的配对名，下拉切换其他待截图文件，也可直接编辑文件名
   - 连续截图：按间隔自动编号保存，便于翻页抓图
 - **项目管理**：`*.mcmp`（JSON）保存目录、容差、策略、忽略区域、导出偏好；启动时自动恢复上次会话
+- **关于与更新检查**：帮助 → 关于，显示版本号、功能简介、MIT 开源说明，提供 GitHub 仓库/发布页跳转；
+  「检查更新」在线读取 GitHub 最新 Release 并与当前版本比较
 
 ## 运行
 
@@ -111,6 +113,7 @@ screenshot_compare/
     ├── adb_dialog.py       ADB 截图对话框
     ├── export_dialog.py    导出选项
     ├── settings_dialog.py  首选项
+    ├── about_dialog.py     关于（版本/开源说明/更新检查）
     ├── image_utils.py      PIL ↔ Qt 转换、混合
     └── style.py            深色主题 QSS 与配色
 tests/test_e2e.py           端到端测试（offscreen）

@@ -7,6 +7,19 @@ APP_NAME = "多截图批量对比工具"
 APP_VERSION = "1.0.0"
 PROJECT_EXT = "mcmp"
 
+# 关于 / 开源信息
+GITHUB_OWNER_REPO = "YUAN207520/screenshot-compare"
+GITHUB_REPO_URL = f"https://github.com/{GITHUB_OWNER_REPO}"
+GITHUB_RELEASES_URL = f"{GITHUB_REPO_URL}/releases"
+GITHUB_LATEST_RELEASE_API = f"https://api.github.com/repos/{GITHUB_OWNER_REPO}/releases/latest"
+LICENSE_NAME = "MIT"
+APP_DESCRIPTION = (
+    "车机 HMI 截图与 UI 设计稿的批量视觉比对工具。"
+    "文件名自动配对，支持并排 / 叠加 / 差异 / 闪烁四种查看模式，"
+    "像素级差异高亮与区域标记，批量导出标注图与 CSV 报告，"
+    "并支持 ADB 直连截图。"
+)
+
 # 尺寸策略
 SIZE_SCALE = "scale"
 SIZE_OVERLAP = "overlap"

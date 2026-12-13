@@ -37,8 +37,11 @@
 
 ## 直接使用（免安装）
 
-从 [Releases](https://github.com/YUAN207520/screenshot-compare/releases) 下载发布包，
-解压到任意目录，双击 `多截图批量对比工具.exe` 即可运行——无需安装。
+从 [Releases](https://github.com/YUAN207520/screenshot-compare/releases/latest) 下载
+`MultiScreenshotCompare-v1.0.0-win64.zip`，解压到任意目录，
+双击 `多截图批量对比工具.exe` 即可运行——无需安装。
+
+> 校验完整性：同页面下载 `SHA256SUMS.txt`，用 `certutil -hashfile <zip> SHA256` 比对。
 
 如需 ADB 截图，把 `platform-tools` 文件夹放到 exe 同目录即可自动识别；
 `platform-tools` 需自行从 [Android SDK 官网](https://developer.android.com/tools/releases/platform-tools) 下载。

@@ -4,6 +4,9 @@
 
 > 仓库地址：https://github.com/YUAN207520/screenshot-compare
 
+**绿色免安装**：下载发布包解压后直接双击 `多截图批量对比工具.exe` 运行，
+无需安装、不写系统目录；配置仅保存在当前用户注册表中。
+
 ## 功能
 
 - **两组导入 · 文件名自动配对**：A 组（设计稿基准）与 B 组（车机实际截图）分别导入，按文件名主名自动配对；大小写、空格、扩展名差异均可匹配，多余的自动列为未匹配。
@@ -32,7 +35,18 @@
 - **关于与更新检查**：帮助 → 关于，显示版本号、功能简介、MIT 开源说明，提供 GitHub 仓库/发布页跳转；
   「检查更新」在线读取 GitHub 最新 Release 并与当前版本比较
 
-## 运行
+## 直接使用（免安装）
+
+从 [Releases](https://github.com/YUAN207520/screenshot-compare/releases) 下载发布包，
+解压到任意目录，双击 `多截图批量对比工具.exe` 即可运行——无需安装。
+
+如需 ADB 截图，把 `platform-tools` 文件夹放到 exe 同目录即可自动识别；
+`platform-tools` 需自行从 [Android SDK 官网](https://developer.android.com/tools/releases/platform-tools) 下载。
+
+配置（adb 路径、容差、上次会话等）保存在当前用户注册表
+`HKCU\Software\ScreenshotCompare`，不写入程序目录，可整体移动或删除程序文件夹。
+
+## 从源码运行
 
 ```bat
 start.bat
@@ -52,7 +66,7 @@ Pillow>=9.0
 PySide6>=6.5,<6.6
 ```
 
-安装：`python -m pip install -r requirements.txt`
+依赖安装：`python -m pip install -r requirements.txt`
 
 ## 打包为 exe
 
@@ -60,7 +74,8 @@ PySide6>=6.5,<6.6
 build.bat
 ```
 
-产物：`dist\多截图批量对比工具\多截图批量对比工具.exe`（单目录版，约 140 MB）
+产物：`dist\多截图批量对比工具\多截图批量对比工具.exe`（单目录绿色版，约 140 MB）
+整个 `dist\多截图批量对比工具` 文件夹可直接拷贝分发，双击 exe 即用。
 如需使用 ADB，把 `platform-tools` 文件夹（含 `adb.exe`）放到 exe 同目录即可自动识别。
 `platform-tools` 需自行从 [Android SDK 官网](https://developer.android.com/tools/releases/platform-tools) 下载（本仓库不包含）。
 

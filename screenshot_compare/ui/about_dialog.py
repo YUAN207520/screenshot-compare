@@ -125,6 +125,11 @@ class AboutDialog(QDialog):
         desc.setStyleSheet("color: #adbac7;")
         root.addWidget(desc)
 
+        portable = QLabel("绿色免安装：解压即用，无需安装流程。")
+        portable.setWordWrap(True)
+        portable.setStyleSheet("color: #adbac7;")
+        root.addWidget(portable)
+
         divider = QLabel()
         divider.setFixedHeight(1)
         divider.setStyleSheet("background: #30363d;")

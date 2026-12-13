@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# 缓存
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# 打包产物
+build/
+dist/
+*.exe
+*.spec.bak
+
+# 本地数据 / 测试产物
+A/
+B/
+testdata/
+testdata_user_backup/
+test_out.txt
+*.mcmp
+
+# 第三方 adb（体积大且受 Google 许可约束，请自行下载 platform-tools）
+bundled_adb/
+output/
+exports/
+diff/
+heat/
+side/
+
+# 工具与 IDE
+.codechat/
+.claude/
+.vscode/
+.idea/
+*.swp
+
+# 系统
+Thumbs.db
+desktop.ini
+.DS_Store
